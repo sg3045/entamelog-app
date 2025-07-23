@@ -1,0 +1,21 @@
+# 依存関係 (Dependencies)
+# npm installで自動生成されるため、共有不要
+/node_modules
+
+# 環境変数ファイル (Environment Variables File)
+# APIキーなどの秘密情報が含まれるため、絶対に共有しない
+.env
+
+# ログファイル (Log Files)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS固有のファイル (OS-specific Files)
+.DS_Store
+Thumbs.db
+
+# ビルド出力 (Build Output)
+# アプリをパッケージ化した際の出力先
+/dist
+/build
